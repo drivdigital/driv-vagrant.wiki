@@ -12,7 +12,7 @@ The list can go on, but this wiki is here to help you understand how to get to g
 
 To get things running, you need to install a few things:
 
-- *git* - [https://git-scm.com/](https://git-scm.com/)
-- *Vagrant* - [https://www.vagrantup.com/](https://www.vagrantup.com/)
-- *Virtual box* - [https://www.virtualbox.org/](https://www.virtualbox.org/)
-- *OS box* - You can get this by running: `vagrant box add http://drivdi-301.rask1.raskesider.no/vagrant/driv.box`
+- **git** - [https://git-scm.com/](https://git-scm.com/)
+- **Vagrant** - [https://www.vagrantup.com/](https://www.vagrantup.com/)
+- **Virtual box** - [https://www.virtualbox.org/](https://www.virtualbox.org/)
+- **OS box** - You can get this by running: `vagrant box add http://drivdi-301.rask1.raskesider.no/vagrant/driv.box`
