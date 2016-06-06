@@ -1,5 +1,3 @@
-## How to create a WordPress project from an existing project using Vagrant
-
 1. Create a customer folder (optional) `mkdir vagrant && cd vagrant`
 
 2. Clone Vagrant into this folder: `git clone https://github.com/drivdigital/driv-vagrant`
