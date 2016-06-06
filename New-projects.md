@@ -2,6 +2,8 @@
 
 2. Clone Vagrant into this folder: `git clone https://github.com/drivdigital/driv-vagrant .`
 
+> If this is the first time installing vagrant, you'll need to add your first 'box' so you can see your website, you can do this by running: `vagrant box add http://drivdi-301.rask1.raskesider.no/vagrant/driv.box` in your vagrant project
+
 3. Create a new subfolder for vagrant folder, this folder should have the same name as a dev URL (eg website.dev) `mkdir website.dev`
 
 4. Make sure /etc/hosts is writeable `sudo chmod 777 /etc/hosts`
