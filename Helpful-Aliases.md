@@ -16,3 +16,10 @@ It's nice to have aliases, these are a few that we use to speed up development u
 - Rename a repo `alias gitrename='gr set-url origin'`
 - Add all modified files and commit `alias gac='ga -A && gc -m'`
 - Cancel any changes made and pull from master `alias gup="git fetch --all && git reset --hard origin/master"`
+
+### Vagrant
+
+- Start the project, regardless of if it's shutdown or halted: `alias vup='vagrant up --provision'`
+- Check if any other boxes are running: `alias vgs='vagrant global-status'`
+- Reimport the `dev.sql` into the database: `alias devdb='vagrant ssh -c "mysql -u root < /vagrant/config/dev.sql"'`
+- Save the current database to the config folder: `alias savedb='vagrant ssh -c "cd /vagrant && ./save-db"'`
