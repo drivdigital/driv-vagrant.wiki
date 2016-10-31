@@ -3,7 +3,8 @@ driv02 is the next setup in the driv-vagrant saga
 ## Changes
 
 * Private network and port forwarding
-The setup has two VM's. The default is using private network which means the host does not need to access sites via port 8080. If you need to run with port forwarding (site.dev:8080). Run `vagrant up vm2`
+The setup has two VM's. The default is using private network which means the host does not need to access sites via port 8080.  
+If you need to run with port forwarding (site.dev:8080). Run `vagrant up vm2`
 
 * PHP7 is the default PHP  
 The box now running PHP 7 as default. If your requirements is PHP 5.6, you can change the version in `<project>/config/php-config.ini`
