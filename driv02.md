@@ -8,5 +8,9 @@ When you run `vagrant up` from the host, the VM will boot up as a `private netwo
 * PHP7 is the default PHP  
 The box now running PHP 7 as default. If your requirements is PHP 5.6, you can change the version in `<project>/config/php-config.ini`
 
+* NFS
+For faster file syncing of the shared folder
 
+* Installed Mailcatcher
+For catching and reading mail. Navigate to `mail.dev` `mail.dev:8080`
 
