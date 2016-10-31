@@ -3,7 +3,7 @@ driv02 is the next setup in the driv-vagrant saga
 ## Changes
 
 * Private network is the default vm.  
-When you run `vagrant up` from the host, the VM is booted as a `private network` meaning it is not necessary to access sites via port 8080 from the host machine. If you want to run the box with port forwarding use `vagrant up vm2` 
+When you run `vagrant up` from the host the VM will boot up as a `private network` meaning it is not necessary to access sites via port 8080 from the host machine. If you want to run the box with port forwarding use `vagrant up vm2`, `vagrant ssh vm2` etc.
 
 
 
