@@ -1,7 +1,5 @@
 driv02 is the next setup in the driv-vagrant saga
 
-
-
 ## Changes
 
 * Private network and port forwarding
