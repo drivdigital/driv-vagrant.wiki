@@ -11,7 +11,7 @@ The box now running PHP 7 as default. If your requirements is PHP 5.6, you can c
 * NFS
 For faster file syncing of the shared folder
 
-* Installed Mailcatcher
+* Installed Mailcatcher  
 For catching and reading mail. Navigate to `mail.dev[:8080]`
 
 ## Known issues
