@@ -20,4 +20,4 @@ For catching and reading mail. Navigate to `mail.dev[:8080]`
 
 ## Known issues
 
-* Some VPN clients may cause conflicts with the setup if the VPN client is active. Disconnect the client before running Vagrant
+* Some VPN clients may cause conflicts if the VPN client is active. Disconnect the client before running Vagrant
