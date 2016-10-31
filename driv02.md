@@ -8,6 +8,9 @@ The setup has two VM's. The default is using private network which means the hos
 * PHP7 is the default PHP  
 The box now running PHP 7 as default. If your requirements is PHP 5.6, you can change the version in `<project>/config/php-config.ini`
 
+
+## New
+
 * NFS
 For faster file syncing of the shared folder
 
