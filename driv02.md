@@ -12,5 +12,5 @@ The box now running PHP 7 as default. If your requirements is PHP 5.6, you can c
 For faster file syncing of the shared folder
 
 * Installed Mailcatcher
-For catching and reading mail. Navigate to `mail.dev` `mail.dev:8080`
+For catching and reading mail. Navigate to `mail.dev[:8080]`
 
