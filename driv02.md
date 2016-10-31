@@ -1,5 +1,9 @@
 driv02 is the next setup in the driv-vagrant saga
 
+## Known issues
+
+* Some VPN clients may cause conflicts with the setup if the VPN client is active. Disconnect the client before running Vagrant
+
 ## Changes
 
 * Private network and port forwarding
