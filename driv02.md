@@ -7,6 +7,7 @@ The setup now has two VM's named `vm1` and `vm2`.
 The default (vm1) is using private network which means the host machine does not need to access sites via port 8080.  
 If you need to run with the old port forwarding scheme (site.dev:8080) use  
 `vagrant up vm2`, `vagrant ssh vm2` etc.  
+Eg. Wordpress: `UPDATE wp_options SET option_value = 'http://website_name.dev' WHERE option_name in ('home', 'siteurl');`  
 **Note: For WordPress and Magento projects you may have to update your `dev.sql` in order to fix `home_url` etc.**   
 * PHP7 is the default PHP  
 The box now running PHP 7 as default. If your requirements is PHP 5.6, you can change the version in `<project>/config/php-config.ini`
