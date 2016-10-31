@@ -3,7 +3,7 @@ driv02 is the next setup in the driv-vagrant saga
 ## Changes
 
 * Private network and port forwarding
-The setup now has two VM's. The default is using private network which means the host machine does not need to access sites via port 8080.  
+The setup now has two VM's. vm1 and vm2. The default (vm1) is using private network which means the host machine does not need to access sites via port 8080.  
 **Note: For WordPress and Magento projects you may have to update your `dev.sql` to fix `home_url` etc.**   
 If you need to run with the old port forwarding scheme (site.dev:8080) use `vagrant up vm2`, `vagrant ssh vm2` etc.
 
