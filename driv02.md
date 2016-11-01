@@ -20,6 +20,9 @@ Makes syncing shared folder faster
 * Mailcatcher  
 For catching and reading mail.  
 Navigate to `mail.dev[:8080]` in order to view mail messages.
+* Logs  
+UI for reading server logs.  
+Navigate to `logs.dev[:8080]` in order to read logs.
 
 ## Known issues
 
