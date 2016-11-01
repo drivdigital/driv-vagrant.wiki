@@ -10,7 +10,7 @@ If you need to run with the old port forwarding scheme (site.dev:8080) use
 Eg. Wordpress: `UPDATE wp_options SET option_value = 'http://website_name.dev' WHERE option_name in ('home', 'siteurl');`  
 **Note: For WordPress and Magento projects you may have to update your `dev.sql` in order to fix `home_url` etc.**   
 * PHP7 is the default PHP  
-The box now running PHP 7 as default. If the requirement is PHP 5.6, you can change the version in `<project>/config/php-config.ini`
+The box now running PHP 7 as default. The version can be changed pr. project in `<project>/config/php-config.ini`
 
 
 ## New
