@@ -23,4 +23,5 @@ Navigate to `mail.dev[:8080]` in order to view mail messages.
 
 ## Known issues
 
+* https://github.com/drivdigital/driv-vagrant/issues/18
 * Some VPN clients may cause conflicts if the VPN client is active. Disconnect the client before running Vagrant
