@@ -3,7 +3,7 @@ driv02 is the next setup in the driv-vagrant saga
 ## Changes
 
 * Private network and port forwarding  
-The setup now supports both port forwarding (vm1,default) and private networks (vm2)   
+The setup now supports both private network (vm1,default) and port forwarding (vm2)   
 The default (vm1) is using private network which means the host machine does not need to access sites via port 8080.  
 If you need to run with the old port forwarding scheme (site.dev:8080) use  
 `vagrant up vm2`, `vagrant ssh vm2` etc.  
